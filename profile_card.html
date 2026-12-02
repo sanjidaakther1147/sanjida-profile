@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanjida Akther – Profile Card</title>
+<style>
+  :root {
+    --navy:  #1d2557;
+    --teal:  #3aa893;
+    --gold:  #e9cf94;
+    --cocoa: #8b5a45;
+    --paper: #fbf8f1;
+    --ink:   #232846;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 16px;                        /* padding */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background:                                /* background */
+      radial-gradient(circle at 15% 20%, rgba(58,168,147,.35), transparent 40%),
+      radial-gradient(circle at 85% 85%, rgba(233,207,148,.35), transparent 40%),
+      var(--navy);
+  }
+
+  .card {
+    width: 860px;                              /* width */
+    max-width: 100%;
+    height: auto;                              /* height */
+    display: flex;
+    background: var(--paper);
+    border: 6px solid var(--gold);             /* border */
+    border-radius: 28px;
+    box-shadow: 0 0 0 4px var(--navy), 0 30px 60px rgba(0,0,0,.45);
+    overflow: hidden;
+  }
+
+  .side {
+    width: 300px;
+    flex-shrink: 0;
+    padding: 36px 24px;
+    text-align: center;                        /* text alignment */
+    color: #fff;
+    background: linear-gradient(180deg, var(--teal), #2c7f93 70%, var(--navy));
+  }
+  .photo {
+    display: block;
+    width: 200px;
+    height: 250px;
+    margin: 0 auto 22px;                       /* margin */
+    border: 5px solid var(--gold);
+    border-radius: 100px 100px 16px 16px;
+    object-fit: cover;
+    object-position: top;
+    background: var(--gold);
+  }
+  .side h1 {
+    margin: 0 0 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.9rem;
+    letter-spacing: .5px;
+  }
+  .role {
+    display: inline-block;
+    padding: 6px 14px;
+    font-size: .85rem;
+    background: rgba(29,37,87,.55);
+    border: 1px solid var(--gold);
+    border-radius: 999px;
+  }
+  .place { margin: 18px 0 0; font-size: .9rem; }
+
+  .main { flex: 1; padding: 34px 36px; text-align: left; }
+  .main h2 {
+    display: inline-block;
+    margin: 26px 0 12px;
+    padding-bottom: 6px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.2rem;
+    color: var(--navy);
+    border-bottom: 3px solid var(--gold);
+  }
+  .main h2:first-child { margin-top: 0; }
+  .main p { margin: 0; line-height: 1.65; font-size: .98rem; }
+
+  .edu { margin: 0; padding: 0; list-style: none; }
+  .edu li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    padding: 12px 14px;
+    background: #fff;
+    border-left: 6px solid var(--teal);
+    border-radius: 6px;
+    font-size: .95rem;
+    line-height: 1.4;
+  }
+  .edu small { display: block; color: #5b6082; }
+  .status {
+    flex-shrink: 0;
+    padding: 3px 10px;
+    font-size: .75rem;
+    color: var(--navy);
+    background: var(--gold);
+    border-radius: 999px;
+  }
+
+  .contact { margin: 0; padding: 0; list-style: none; font-size: .95rem; word-break: break-word; }
+  .contact li { padding: 5px 0; }
+  .contact b { display: inline-block; width: 74px; color: var(--cocoa); }
+  .contact a { color: var(--navy); text-decoration: none; border-bottom: 1px dotted var(--navy); }
+
+  @media (max-width: 700px) {
+    .card { flex-direction: column; }
+    .side { width: 100%; }
+    .main { padding: 28px 22px; }
+  }
+</style>
+</head>
+<body>
+
+<article class="card">
+
+  <aside class="side">
+    <img class="photo" alt="Sanjida Akther in her graduation cap and gown" src="photo.jpg">
+    <h1>Sanjida Akther</h1>
+    <span class="role">Aspiring Data Analyst</span>
+    <p class="place">Sylhet, Bangladesh</p>
+  </aside>
+
+  <section class="main">
+    <h2>Profile</h2>
+    <p>
+      Aspiring data analyst with a Diploma in Information Technology and a BSc in
+      Computer Science and Engineering in progress. I enjoy turning raw data into
+      clear, actionable insights, and I am looking for an opportunity to apply my
+      skills and keep growing through practical, real-world projects.
+    </p>
+
+    <h2>Education</h2>
+    <ul class="edu">
+      <li>
+        <div>
+          <strong>BSc in Computer Science and Engineering</strong>
+          <small>Leading University, Sylhet, Bangladesh</small>
+        </div>
+        <span class="status">Ongoing</span>
+      </li>
+      <li>
+        <div>
+          <strong>Diploma in Information Technology</strong>
+        </div>
+        <span class="status">Completed</span>
+      </li>
+    </ul>
+
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li><b>Email</b> <a href="mailto:sanjidaakther1147@gmail.com">sanjidaakther1147@gmail.com</a></li>
+      <li><b>LinkedIn</b> <a href="https://www.linkedin.com/in/sanjida-akther-96b278260" target="_blank" rel="noopener">linkedin.com/in/sanjida-akther-96b278260</a></li>
+      <li><b>Location</b> Sylhet, Bangladesh</li>
+    </ul>
+  </section>
+
+</article>
+
+</body>
+</html>
